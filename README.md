@@ -60,8 +60,8 @@
       Python 🐍<br/>C / Embedded C<br/>Arduino Framework
     </td>
     <td align="center" valign="top">
-      <img src="https://skillicons.dev/icons?i=git,github,linux,arch,kali,pycharm&perline=3&theme=dark" /><br/><br/>
-      Git &amp; GitHub<br/>Linux (Arch &amp; Kali basics)<br/>PyCharm · Arduino IDE
+      <img src="https://skillicons.dev/icons?i=git,github,linux,arch,debian,pycharm&perline=3&theme=dark" /><br/><br/>
+      Git &amp; GitHub<br/>Linux (Arch &amp; Debian)<br/>PyCharm · Arduino IDE
     </td>
     <td align="center" valign="top">
       <h1>🧠 📊 ⚡</h1>
