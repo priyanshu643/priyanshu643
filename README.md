@@ -5,13 +5,13 @@
 
 <p align="center">
   <a href="https://github.com/priyanshu643">
-    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&height=50&lines=Hi+%F0%9F%91%8B%2C+I%27m+Priyanshu+Raj;%F0%9F%9A%80+Future+AI+Engineer+%7C+Python+Developer;%E2%9A%99%EF%B8%8F+Tech+Innovator+%E2%80%A2+Hardware+%2B+Software;%F0%9F%A7%A0+Building+intelligent+real-world+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=760&height=50&lines=Hi+%F0%9F%91%8B%2C+I%27m+Priyanshu+Raj;%F0%9F%9A%80+Aspiring+AI%2FML+Engineer+%7C+Python+Developer;%E2%9A%99%EF%B8%8F+Tech+Innovator+%E2%80%A2+Hardware+%2B+Software;%F0%9F%A7%A0+Building+intelligent+real-world+systems" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Diploma-Electrical%20Engineering-7aa2f7?style=for-the-badge&labelColor=1a1b26" />
-  <img src="https://img.shields.io/badge/GKV-Haridwar-bb9af7?style=for-the-badge&labelColor=1a1b26" />
+  <img src="https://img.shields.io/badge/B.Tech-2nd%20Year%20(Lateral%20Entry)-7aa2f7?style=for-the-badge&labelColor=1a1b26" />
+  <img src="https://img.shields.io/badge/Diploma%20EE-GKV%20Haridwar%20%E2%9C%93-bb9af7?style=for-the-badge&labelColor=1a1b26" />
   <img src="https://komarev.com/ghpvc/?username=priyanshu643&label=Profile%20Views&color=7dcfff&style=for-the-badge&labelColor=1a1b26" />
   <img src="https://img.shields.io/github/followers/priyanshu643?style=for-the-badge&color=9ece6a&labelColor=1a1b26&logo=github" />
 </p>
@@ -26,7 +26,7 @@
 ## 👨‍💻 About Me
 
 <p align="center">
-  <img src="./assets/about.svg" alt="🎓 Diploma in Electrical Engineering (2nd Year) · 💡 Transitioning into Python Development &amp; AI/ML · 🔬 Curious builder who loves experimenting with technology · 🌱 Currently learning how intelligent systems solve real-world problems" width="100%" />
+  <img src="./assets/about.svg" alt="🎓 B.Tech 2nd Year (Lateral Entry) · 🎓 Diploma in Electrical Engineering, GKV Haridwar (Completed) · 🎯 Aspiring AI/ML Engineer · 💡 Transitioning into Python Development &amp; AI/ML · 🔬 Curious builder who loves experimenting with technology · 🌱 Currently learning how intelligent systems solve real-world problems" width="100%" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />

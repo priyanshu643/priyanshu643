@@ -26,7 +26,7 @@
   .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',Menlo,monospace; }
   .bar { fill:#565f89; font-size:13px; }
   .prompt { font-size:17px; fill:#c0caf5; }
-  .typed { clip-path: inset(0 100% 0 0); animation: type 2.4s steps(64,end) 1.6s forwards; }
+  .typed { clip-path: inset(0 100% 0 0); animation: type 2.4s steps(62,end) 1.6s forwards; }
   @keyframes type { to { clip-path: inset(0 0 0 0); } }
   .cursor { animation: blink 1s step-end infinite; }
   @keyframes blink { 50% { opacity:0; } }
@@ -48,7 +48,7 @@
 <rect x="1" y="38" width="998" height="332" fill="url(#scan)" rx="12" pointer-events="none"/>
 <g class="mono prompt" transform="translate(48,290)">
   <text x="0" y="0"><tspan fill="#9ece6a">❯</tspan> <tspan fill="#7aa2f7">whoami</tspan></text>
-  <text x="0" y="30" class="typed"><tspan fill="#c0caf5">Priyanshu Raj</tspan><tspan fill="#565f89"> — </tspan><tspan fill="#bb9af7">Diploma in Electrical Engineering</tspan><tspan fill="#565f89"> @ </tspan><tspan fill="#e0af68">GKV Haridwar</tspan></text>
+  <text x="0" y="30" class="typed"><tspan fill="#c0caf5">Priyanshu Raj</tspan><tspan fill="#565f89"> — </tspan><tspan fill="#bb9af7">B.Tech (Lateral Entry)</tspan><tspan fill="#565f89"> · </tspan><tspan fill="#e0af68">Aspiring AI/ML Engineer</tspan></text>
 </g>
 <text x="48" y="350" class="mono prompt" fill="#9ece6a">❯</text><rect class="cursor" x="70" y="335" width="10" height="20" fill="#c0caf5"/>
 </svg>
